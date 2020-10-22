@@ -5,7 +5,7 @@ Halcyon source code is available from
 Clone the repository as follows:
 
 ```sh
-$ git clone https://github.com/iarthair/halcyon.git
+$ git clone https://github.com/iarthair/halcyon-ssg.git
 ```
 
 Run `setup.py` in the usual way to build and install, dependencies should
