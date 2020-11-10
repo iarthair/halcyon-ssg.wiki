@@ -46,7 +46,7 @@ pretty flexible so far.
 
 ## Right, I'm Onboard! Where Do I Get Halcyon?
 
-Clone from <https://github.com/iarthair/halcyon.git>.
+Clone from <https://github.com/iarthair/halcyon-ssg.git>.
 
 ## I Lied, I'm Not!
 
