@@ -110,7 +110,7 @@ Now edit `templates/content.html` to read as follows:
 ```
 
 Problem solved. But this is not a tutorial about Jinja templates, which have
-[excellent documnentation][1] so we'll leave it at that.
+[excellent documentation][1] so we'll leave it at that.
 The overview page has no entry in the index. That will be left as an exercise
 (hint: added it to the `pages:` list but you will need to modify the
 overview template to skip itself when listing pages).
@@ -143,7 +143,7 @@ blog: !search blog
 ```
 
 This tells Halcyon to search for content in the directory `blog` and all its
-subdirectories.  For every Markdown file it finds it adds a page as if
+sub-directories.  For every Markdown file it finds it adds a page as if
 
 ```yaml
   - !page

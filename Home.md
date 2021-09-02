@@ -8,7 +8,7 @@ on [Jinja2][1] and [PyYAML][2] and [cmark-gfm][7].
 ## Seriously? Another Static Site Generator?
 
 It came about because I was putting together a website using [Jekyll][5], which
-is a great tool and I thoroughly reccommend it, but I found Ruby's module
+is a great tool and I thoroughly recommend it, but I found Ruby's module
 infrastructure infuriating.  As I develop across a few machines regularly I
 wanted compatible environments on each, but after a few false starts I ended up
 with Ruby broken and un-uninstallable on one system and what did work wasn't
@@ -16,9 +16,9 @@ compatible with my other system.
 
 ## Aren't There Alternatives?
 
-I have used [Sphinx][3] and [Mkdocs][4] to build documentation, again great
-tools, however they have different aims than Jekyll being inteneded for
-documentation rather than general websites.  Being Python applications,
+I have used [Sphinx][3] and [Mkdocs][4] to build documentation, they are
+excellent tools, however they have different aims than Jekyll being intended
+for documentation rather than general websites.  Being Python applications,
 however, I have a lot more experience with the Python development environment
 and I find them no trouble.
 
@@ -31,7 +31,7 @@ since I wrote a serious Python program, so I decided it would be handy to
 revise my skills, particularly adapting to Python 3 differences.  Additionally
 it was a useful exercise to familiarise myself with PyYAML and Jinja.
 
-## Ok So Your Python Skills Are Great Again. Now What?
+## Ok So Your Python Skills Are Back. Now What?
 
 After a few days' hacking the script got a bit too long so I split it into
 modules which better separate functionality and is package manager friendly.
@@ -40,9 +40,10 @@ This also helps give it an air of professionalism!
 ## Wait! What? You Want Me To Use This?
 
 Why not?  Well, if you want a mature production quality static site generator,
-use one of the programs above; if you want to hack and extend, Halcyon is
-much simpler to understand and modify.  It needs a bit more work but it's
-pretty flexible so far.
+use one of the programs above; if you want to hack and extend, Halcyon is much
+simpler to understand and modify.  Perhaps it needs a bit more work but it's
+pretty flexible so far. In any case I've used it to build a few websites and
+everything seems reliable.
 
 ## Right, I'm Onboard! Where Do I Get Halcyon?
 

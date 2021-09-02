@@ -4,7 +4,7 @@ Getting started with Halcyon is pretty straightforward.  We can start by
 generating a very traditional website from Halcyon's Markdown documentation.
 
 Building a modern responsive site isn't much different in principle, the only
-real differences are the use of CSS, Javascript and significantly more complex
+real differences are the use of CSS, JavaScript and significantly more complex
 structures in the HTML itself.  A traditional web site has much less
 boilerplate making it a better choice to demonstrate principles.
 

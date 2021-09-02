@@ -1,5 +1,27 @@
 # YaML tags.
 
+Halcyon makes significant use of YaML tags.  It implements the following tags
+to mark points in the site configuration which specify output pages and input
+and configuration data.
+
+Tag | Argument |Description
+------|------|----
+`!page` | mapping | Create output page based on variables in mapping.
+`!content` | filename | Include Commonmark content and frontmatter.
+`!plaintext` | string | Include plain text from file.
+`!markdown` | string | Mark plain text string for Commonmark processing.
+`!config` | path | Search for config files and include content.
+`!search` | path | Search for content files and add output pages.
+
+The most important tags are `!page` and `!content`. When Halcyon encounters a
+`!page` tag it adds the associated configuration data an internal list of pages
+it should generate.  `!content` adds content from a markdown file to a page and
+is automatically recognised in some cases. A page can contain any number of
+`!content` tagged variables, although Halcyon treats the `content` variable
+specially and this should be used for primary content. `!plaintext` is similar
+to `!content` except that the file content is used verbatim and does not
+support metadata or frontmatter.
+
 Halcyon implements the following tags to mark points in the sitemap
 which specify output pages and included input and configuration files.
 
@@ -22,7 +44,7 @@ Any non-special page variable may be tagged as content, and a  page can contain
 any number of `!content` tagged variables.
 
 However, Halcyon treats the `content` variable specially and this should be
-used for primary content.  Any frontmatter found the the Markdown file is
+used for primary content.  Any frontmatter found in the Markdown file is
 merged with the page variables before computing defaults for the special
 variables.
 
@@ -63,10 +85,20 @@ If the source frontmatter does not specify a `date` value, the source file's
 modification time is used.  The actual modification time is always available
 as the date property.
 
+## `!plaintext` -- Include Verbatim  Content
+
+Similar to `!content` except that the file's content is used verbatim.
+There is no support for metadata or frontmatter.
+
+Property | description
+---|---
+filename | Source file name.
+date | Source file modification time.
+
 ## `!markdown` -- Include Markdown from YaML Value
 
 Mark a value for processing as Markdown. This is intended for shorts pieces of
-text which might benefit from inline ior block markup but which storing in a
+text which might benefit from inline or block markup but which storing in a
 separate file might be overkill.
 
 If the raw text is required it can be accessed via the value's `source`
@@ -75,7 +107,7 @@ property as for `!content`. No other properties are supported.
 ## `!search` -- Automatically Create Output Pages
 
 Halcyon can automatically perform a recursive directory scan for markdown files
-using `!search`. The parameter is a list of dircetories to search for content.
+using `!search`. The parameter is a list of directories to search for content.
 Directories are separated with the system's PATH separator (normally ':',
 ';' for Windows).
 
@@ -85,7 +117,7 @@ page setting.
 
 ## `!config` -- Include Extra Configuration
 
-Finally '!config' is used to read extra configuration files. The parameter is a
+`!config` is used to read extra configuration files. The parameter is a
 list of directories to search using the same syntax as `!search`.  Unlike
 `!search`, only a single level directory scan is performed.
 
